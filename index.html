@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Syed Muhammad Ahsan Jan - CV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        /* ---------- GLOBAL RESET ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(120deg, #f4f7fa, #e8eef5);
+            color: #333;
+            line-height: 1.6;
+            padding: 30px;
+            animation: fadeIn 1.2s ease-in;
+        }
+
+        /* ---------- HEADER ---------- */
+        header {
+            text-align: center;
+            padding: 25px;
+            background: #0a3d62;
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            animation: slideDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1rem;
+        }
+
+        /* ---------- SECTIONS ---------- */
+        section {
+            background: white;
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+            animation: fadeUp 1s ease;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        /* ---------- HEADINGS ---------- */
+        h2 {
+            color: #0a3d62;
+            margin-bottom: 12px;
+            border-left: 5px solid #0a3d62;
+            padding-left: 10px;
+        }
+
+        h4 {
+            margin-top: 12px;
+            color: #555;
+        }
+
+        /* ---------- LISTS ---------- */
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* ---------- LINKS ---------- */
+        a {
+            color: #0a3d62;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- HR ---------- */
+        hr {
+            border: none;
+            height: 1px;
+            background: #ddd;
+            margin: 20px 0;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #666;
+            font-size: 0.9rem;
+            animation: fadeIn 1.5s ease;
+        }
+
+        /* ---------- ANIMATIONS ---------- */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Syed Muhammad Ahsan Jan</h1>
+        <p>
+            Computer Systems Engineering Student <br>
+            University of Engineering & Technology, Peshawar
+        </p>
+    </header>
+
+    <!-- PERSONAL INFORMATION -->
+    <section>
+        <h2>Personal Information</h2>
+        <p><strong>Date of Birth:</strong> 2 March 2005</p>
+        <p><strong>Nationality:</strong> Pakistani</p>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>Address:</strong> Garhi Saidan, Warsak Road, Peshawar, Pakistan</p>
+        <p><strong>Email:</strong> 23pwcse2309@uetpeshawar.edu.pk</p>
+        <p><strong>Phone:</strong> +92 333 6640434</p>
+        <p><strong>WhatsApp:</strong>
+            <a href="https://wa.me/923336640434" target="_blank">Chat on WhatsApp</a>
+        </p>
+        <p><strong>Instagram:</strong>
+            <a href="https://www.instagram.com/ahsan_khan.n" target="_blank">ahsan_khan.n</a>
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <strong>BSc Computer Systems Engineering</strong><br>
+                University of Engineering & Technology, Peshawar<br>
+                <em>2023 – Present</em>
+            </li>
+            <li>
+                <strong>FSc (Additional Mathematics)</strong><br>
+                Government College Peshawar<br>
+                <em>2023</em>
+            </li>
+            <li>
+                <strong>FSc (Pre-Medical)</strong><br>
+                Government College Peshawar<br>
+                <em>2022</em>
+            </li>
+            <li>
+                <strong>Matric</strong><br>
+                Peshawar Model School Boys 2<br>
+                <em>2020</em>
+            </li>
+        </ul>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML5, CSS, Java, C++</li>
+            <li>Microsoft Word, Excel, PowerPoint</li>
+            <li>Google Docs & Google Drive</li>
+            <li>Basic Flutter & Dart</li>
+            <li>Basic Networking, Signals & Circuits</li>
+            <li>Critical Thinking & Team Work</li>
+        </ul>
+    </section>
+
+    <!-- LANGUAGE SKILLS -->
+    <section>
+        <h2>Language Skills</h2>
+        <ul>
+            <li><strong>Pashto:</strong> Mother Tongue</li>
+            <li><strong>Urdu:</strong> Mother Tongue</li>
+            <li><strong>English:</strong> Intermediate (B1–B2)</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li>
+                <strong>Soccer Bot</strong><br>
+                Autonomous robot capable of ball detection and goal scoring.
+            </li>
+            <li>
+                <strong>Obstacle Avoider Robot</strong><br>
+                Robot using sensors and microcontrollers to avoid obstacles.
+            </li>
+            <li>
+                <strong>Banking System Application</strong><br>
+                File-based banking system with account and transaction management.
+            </li>
+            <li>
+                <strong>Interprocess Communication System</strong><br>
+                Server–client IPC using message queues (DSA project).
+            </li>
+        </ul>
+    </section>
+
+    <!-- VOLUNTEERING -->
+    <section>
+        <h2>Volunteering</h2>
+        <ul>
+            <li>
+                <strong>University Sports Society</strong><br>
+                Lower cabinet member supporting sports events.
+            </li>
+            <li>
+                <strong>Khwab-e-Taleem Society</strong><br>
+                Supporting underprivileged students and girls’ education.
+            </li>
+            <li>
+                <strong>Microsoft Learn Student Ambassador</strong><br>
+                Promoting technology and peer learning.
+            </li>
+            <li>
+                <strong>Al Khidmat Foundation</strong><br>
+                Volunteer in community welfare activities.
+            </li>
+        </ul>
+    </section>
+
+    <!-- HOBBIES -->
+    <section>
+        <h2>Hobbies & Interests</h2>
+        <h4>Hobbies</h4>
+        <ul>
+            <li>Cricket</li>
+            <li>Badminton</li>
+            <li>Mobile & PC e-Gaming</li>
+        </ul>
+
+        <h4>Interests</h4>
+        <ul>
+            <li>New Technology</li>
+            <li>Computing</li>
+            <li>Cars & Driving</li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Syed Muhammad Ahsan Jan</p>
+    </footer>
+
+</body>
+</html>
